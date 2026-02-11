@@ -1,0 +1,50 @@
+/* ===== RESPONSIVE ===== */
+
+/* Ajustes generales para que no se rompa en móviles */
+.pagina {
+    min-height: 100vh;
+}
+
+/* Ajustes específicos para teléfonos */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .pagina {
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .caja {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    input {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .pregunta-card {
+        padding: 15px;
+    }
+
+    #mensajeResultado {
+        font-size: 15px;
+    }
+}
